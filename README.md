@@ -1,4 +1,4 @@
-#LINK DO SANDBOXA
+# LINK DO SANDBOXA
 https://codesandbox.io/p/devbox/f8fyzx
 
 # React Native with Expo template
