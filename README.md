@@ -1,3 +1,6 @@
+#LINK DO SANDBOXA
+https://codesandbox.io/p/devbox/f8fyzx
+
 # React Native with Expo template
 
 By default Expo web is automatically running but you can use the QR code in the application log to open Expo on your iOS or Android device. 
